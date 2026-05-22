@@ -1,5 +1,7 @@
 # C++ Constant Folding Optimizer IDE
 
+https://github.com/user-attachments/assets/0cd8d33c-8211-437e-9452-90153083c989
+
 A mini compiler optimization tool built in C++ with a modern web based IDE interface. This project demonstrates core compiler optimization techniques including Lexical Analysis, Constant Folding, Constant Propagation, and Algebraic Simplification.
 
 The optimizer takes simple C++ style assignment statements as input, analyzes them, applies compile time optimizations, and generates optimized code.
@@ -296,10 +298,6 @@ This project demonstrates:
 * Parse Tree Visualization
 * Semantic Analysis
 * Dead Code Elimination
-
-https://github.com/user-attachments/assets/0cd8d33c-8211-437e-9452-90153083c989
-
-
 * Common Subexpression Elimination
 * Strength Reduction
 * Intermediate Code Generation
